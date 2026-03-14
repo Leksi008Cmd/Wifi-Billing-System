@@ -1,0 +1,1235 @@
+INFO 2026-03-12 14:42:40,201 autoreload 15924 13992 Watching for file changes with StatReloader
+ERROR 2026-03-12 14:43:15,916 log 15924 5064 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: index.html
+ERROR 2026-03-12 14:43:15,931 basehttp 15924 5064 "GET / HTTP/1.1" 500 90210
+ERROR 2026-03-12 14:43:17,597 log 15924 15860 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: index.html
+ERROR 2026-03-12 14:43:17,625 basehttp 15924 15860 "GET / HTTP/1.1" 500 89917
+WARNING 2026-03-12 14:43:18,268 log 15924 15860 Not Found: /favicon.ico
+WARNING 2026-03-12 14:43:18,324 basehttp 15924 15860 "GET /favicon.ico HTTP/1.1" 404 3171
+INFO 2026-03-12 15:15:20,686 autoreload 7012 15400 Watching for file changes with StatReloader
+INFO 2026-03-12 15:15:26,707 basehttp 7012 9352 "GET / HTTP/1.1" 200 6846
+WARNING 2026-03-12 15:15:26,995 log 7012 9352 Not Found: /css/style.css
+WARNING 2026-03-12 15:15:27,059 log 7012 14888 Not Found: /js/app.js
+WARNING 2026-03-12 15:15:27,082 basehttp 7012 9352 "GET /css/style.css HTTP/1.1" 404 3177
+WARNING 2026-03-12 15:15:27,118 basehttp 7012 14888 "GET /js/app.js HTTP/1.1" 404 3165
+INFO 2026-03-12 15:22:12,113 basehttp 7012 3920 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 15:22:12,995 basehttp 7012 3920 "GET /static/css/style.css HTTP/1.1" 200 7240
+INFO 2026-03-12 15:22:12,998 basehttp 7012 13360 "GET /static/js/app.js HTTP/1.1" 200 21350
+INFO 2026-03-12 15:23:57,286 basehttp 7012 13360 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 15:24:35,667 autoreload 1920 13724 Watching for file changes with StatReloader
+INFO 2026-03-12 15:25:06,341 basehttp 1920 14432 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 16:00:49,896 basehttp 1920 2024 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 16:00:49,942 basehttp 1920 2024 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:00:49,943 basehttp 1920 2996 "GET /static/js/app.js HTTP/1.1" 304 0
+INFO 2026-03-12 16:01:30,319 basehttp 1920 8528 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:01:30,417 basehttp 1920 6836 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:01:45,771 basehttp 1920 8528 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:01:46,384 basehttp 1920 6836 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:02:06,505 basehttp 1920 8528 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:02:06,601 basehttp 1920 8528 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:02:07,061 basehttp 1920 6836 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:02:07,081 basehttp 1920 6836 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:02:20,933 basehttp 1920 8528 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:02:20,943 basehttp 1920 8528 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:02:21,078 basehttp 1920 6836 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:02:21,118 basehttp 1920 6836 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:03:08,395 basehttp 1920 2996 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 16:03:09,994 basehttp 1920 2996 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 16:03:11,136 basehttp 1920 2996 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 16:03:38,587 basehttp 1920 2996 "GET / HTTP/1.1" 200 6863
+INFO 2026-03-12 16:03:39,150 basehttp 1920 2996 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:03:39,245 basehttp 1920 2996 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:03:41,100 basehttp 1920 2024 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+INFO 2026-03-12 16:03:41,178 basehttp 1920 2996 "GET /static/admin/css/base.css HTTP/1.1" 200 21207
+INFO 2026-03-12 16:03:41,190 basehttp 1920 9740 "GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+INFO 2026-03-12 16:03:41,241 basehttp 1920 16224 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+INFO 2026-03-12 16:03:41,281 basehttp 1920 9836 "GET /static/admin/css/login.css HTTP/1.1" 200 958
+INFO 2026-03-12 16:03:41,337 basehttp 1920 9740 "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2026-03-12 16:03:41,338 basehttp 1920 2996 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-03-12 16:04:02,616 basehttp 1920 2996 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:04:02,915 basehttp 1920 2996 "GET /admin/ HTTP/1.1" 200 9828
+INFO 2026-03-12 16:04:02,971 basehttp 1920 2996 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-03-12 16:04:03,067 basehttp 1920 2996 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2026-03-12 16:04:03,087 basehttp 1920 9740 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+ERROR 2026-03-12 16:04:20,931 log 1920 9740 Internal Server Error: /admin/auth/group/add/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 175, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 63, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 63, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 45, in render
+    return super().render(context)
+           ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\library.py", line 271, in render
+    new_context = context.new(_dict)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 265, in new
+    new_context = super().new(values)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 110, in new
+    new_context = copy(self)
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\copy.py", line 82, in copy
+    return copier(x)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 158, in __copy__
+    duplicate = super().__copy__()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 39, in __copy__
+    duplicate.dicts = self.dicts[:]
+    ^^^^^^^^^^^^^^^
+AttributeError: 'super' object has no attribute 'dicts' and no __dict__ for setting new attributes
+ERROR 2026-03-12 16:04:21,129 basehttp 1920 9740 "GET /admin/auth/group/add/ HTTP/1.1" 500 431008
+INFO 2026-03-12 16:04:26,553 basehttp 1920 9740 "GET /admin/ HTTP/1.1" 200 9828
+ERROR 2026-03-12 16:04:31,132 log 1920 9740 Internal Server Error: /admin/auth/user/add/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 175, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 63, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 63, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 45, in render
+    return super().render(context)
+           ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\library.py", line 271, in render
+    new_context = context.new(_dict)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 265, in new
+    new_context = super().new(values)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 110, in new
+    new_context = copy(self)
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\copy.py", line 82, in copy
+    return copier(x)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 158, in __copy__
+    duplicate = super().__copy__()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 39, in __copy__
+    duplicate.dicts = self.dicts[:]
+    ^^^^^^^^^^^^^^^
+AttributeError: 'super' object has no attribute 'dicts' and no __dict__ for setting new attributes
+ERROR 2026-03-12 16:04:31,224 basehttp 1920 9740 "GET /admin/auth/user/add/ HTTP/1.1" 500 479986
+INFO 2026-03-12 16:04:35,063 basehttp 1920 9740 "GET /admin/ HTTP/1.1" 200 9828
+ERROR 2026-03-12 16:04:39,631 log 1920 9740 Internal Server Error: /admin/billing/advertisement/add/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 809, in get_form
+    return modelform_factory(self.model, **defaults)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\forms\models.py", line 642, in modelform_factory
+    return type(form)(class_name, (form,), form_class_attrs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\forms\models.py", line 321, in __new__
+    raise FieldError(message)
+django.core.exceptions.FieldError: Unknown field(s) (image) specified for Advertisement
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 688, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 62, in _wrapper_view_func
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 242, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1886, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\decorators.py", line 46, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1747, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1782, in _changeform_view
+    ModelForm = self.get_form(
+        request, obj, change=not add, fields=flatten_fieldsets(fieldsets)
+    )
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 811, in get_form
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Unknown field(s) (image) specified for Advertisement. Check fields/fieldsets/exclude attributes of class AdvertisementAdmin.
+ERROR 2026-03-12 16:04:39,788 basehttp 1920 9740 "GET /admin/billing/advertisement/add/ HTTP/1.1" 500 144357
+INFO 2026-03-12 16:04:42,584 basehttp 1920 9740 "GET /admin/ HTTP/1.1" 200 9828
+INFO 2026-03-12 16:05:36,238 autoreload 1920 13724 C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\billing\admin.py changed, reloading.
+INFO 2026-03-12 16:05:39,861 autoreload 5472 9876 Watching for file changes with StatReloader
+WARNING 2026-03-12 16:07:43,414 log 5472 16148 Forbidden: /api/billing/users/
+WARNING 2026-03-12 16:07:43,426 basehttp 5472 16148 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 16:08:02,243 log 5472 16148 Forbidden: /api/billing/dashboard/
+WARNING 2026-03-12 16:08:02,244 basehttp 5472 16148 "GET /api/billing/dashboard/ HTTP/1.1" 403 58
+INFO 2026-03-12 16:08:25,749 basehttp 5472 16148 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:08:25,928 basehttp 5472 6904 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:09:12,402 autoreload 5472 9876 C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\billing\urls.py changed, reloading.
+INFO 2026-03-12 16:09:16,096 autoreload 13152 6780 Watching for file changes with StatReloader
+INFO 2026-03-12 16:09:55,176 basehttp 13152 2272 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:09:55,225 basehttp 13152 15788 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:10:14,862 basehttp 13152 2272 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:10:14,895 basehttp 13152 15788 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+ERROR 2026-03-12 16:10:37,023 log 13152 2272 Internal Server Error: /api/billing/public/plans/
+ERROR 2026-03-12 16:10:37,025 basehttp 13152 2272 "GET /api/billing/public/plans/ HTTP/1.1" 500 92
+INFO 2026-03-12 16:10:56,777 autoreload 13152 6780 C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\billing\public_views.py changed, reloading.
+INFO 2026-03-12 16:11:00,746 autoreload 8896 15308 Watching for file changes with StatReloader
+INFO 2026-03-12 16:11:18,851 basehttp 8896 8492 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:11:19,801 basehttp 8896 15868 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:13:42,202 basehttp 8896 9344 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:13:43,124 basehttp 8896 7460 "GET /static/js/app.js HTTP/1.1" 200 48736
+INFO 2026-03-12 16:13:43,178 basehttp 8896 9344 "GET /static/css/style.css HTTP/1.1" 200 7240
+WARNING 2026-03-12 16:13:49,156 log 8896 9344 Not Found: /favicon.ico
+WARNING 2026-03-12 16:13:49,158 basehttp 8896 9344 "GET /favicon.ico HTTP/1.1" 404 3171
+INFO 2026-03-12 16:14:05,386 basehttp 8896 9344 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:14:05,883 basehttp 8896 9344 "GET /static/css/hotspot.css HTTP/1.1" 200 9031
+INFO 2026-03-12 16:14:05,884 basehttp 8896 7460 "GET /static/js/hotspot.js HTTP/1.1" 200 15861
+INFO 2026-03-12 16:14:06,108 basehttp 8896 7460 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:14:30,538 basehttp 8896 7460 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:14:30,634 basehttp 8896 7460 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:14:30,905 basehttp 8896 9344 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+INFO 2026-03-12 16:14:30,906 basehttp 8896 7460 "GET /static/admin/css/base.css HTTP/1.1" 200 21207
+INFO 2026-03-12 16:14:30,933 basehttp 8896 1556 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+INFO 2026-03-12 16:14:30,952 basehttp 8896 7460 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-03-12 16:14:30,958 basehttp 8896 6896 "GET /static/admin/css/login.css HTTP/1.1" 200 958
+INFO 2026-03-12 16:14:30,967 basehttp 8896 16312 "GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+INFO 2026-03-12 16:14:31,001 basehttp 8896 920 "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2026-03-12 16:14:55,972 basehttp 8896 920 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4360
+INFO 2026-03-12 16:15:11,133 basehttp 8896 920 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:15:11,193 basehttp 8896 920 "GET /admin/ HTTP/1.1" 200 9828
+INFO 2026-03-12 16:15:11,251 basehttp 8896 920 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-03-12 16:15:11,255 basehttp 8896 6896 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2026-03-12 16:15:11,255 basehttp 8896 16312 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+ERROR 2026-03-12 16:15:20,382 log 8896 6896 Internal Server Error: /admin/billing/advertisement/add/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 175, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 157, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 167, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 63, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 63, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 45, in render
+    return super().render(context)
+           ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\library.py", line 271, in render
+    new_context = context.new(_dict)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 265, in new
+    new_context = super().new(values)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 110, in new
+    new_context = copy(self)
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\copy.py", line 82, in copy
+    return copier(x)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 158, in __copy__
+    duplicate = super().__copy__()
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\template\context.py", line 39, in __copy__
+    duplicate.dicts = self.dicts[:]
+    ^^^^^^^^^^^^^^^
+AttributeError: 'super' object has no attribute 'dicts' and no __dict__ for setting new attributes
+ERROR 2026-03-12 16:15:20,442 basehttp 8896 6896 "GET /admin/billing/advertisement/add/ HTTP/1.1" 500 432337
+INFO 2026-03-12 16:15:23,146 basehttp 8896 6896 "GET /admin/ HTTP/1.1" 200 9828
+INFO 2026-03-12 16:16:47,972 basehttp 8896 16032 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:16:48,082 basehttp 8896 14688 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:22:14,768 basehttp 8896 16180 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:22:14,803 basehttp 8896 14416 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:22:34,517 basehttp 8896 16180 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:22:34,732 basehttp 8896 14416 "GET / HTTP/1.1" 200 7158
+INFO 2026-03-12 16:23:27,060 basehttp 8896 16180 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:23:27,631 basehttp 8896 14416 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:24:07,143 basehttp 8896 9420 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:24:07,889 basehttp 8896 9420 "GET /static/js/app.js HTTP/1.1" 200 28043
+INFO 2026-03-12 16:24:08,117 basehttp 8896 9420 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:24:08,158 basehttp 8896 9420 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:24:08,179 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:24:08,283 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:24:08,303 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+ERROR 2026-03-12 16:24:17,296 log 8896 1100 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:24:17,337 basehttp 8896 1100 "GET /api/billing/users/ HTTP/1.1" 500 158506
+ERROR 2026-03-12 16:24:17,462 log 8896 9420 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:24:17,554 basehttp 8896 9420 "GET /api/billing/users/ HTTP/1.1" 500 158506
+INFO 2026-03-12 16:24:28,527 basehttp 8896 9420 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:24:28,536 basehttp 8896 9420 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+ERROR 2026-03-12 16:24:59,683 log 8896 9420 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:24:59,717 basehttp 8896 9420 "GET /api/billing/users/ HTTP/1.1" 500 158506
+ERROR 2026-03-12 16:24:59,839 log 8896 1100 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:24:59,867 basehttp 8896 1100 "GET /api/billing/users/ HTTP/1.1" 500 158506
+INFO 2026-03-12 16:25:18,732 basehttp 8896 1100 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:25:18,851 basehttp 8896 1100 "GET /static/js/hotspot.js HTTP/1.1" 304 0
+INFO 2026-03-12 16:25:18,949 basehttp 8896 1100 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:25:22,150 basehttp 8896 1100 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:25:22,482 basehttp 8896 1100 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:25:33,048 basehttp 8896 1100 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:25:33,104 basehttp 8896 1100 "GET /static/js/app.js HTTP/1.1" 200 28043
+INFO 2026-03-12 16:25:33,280 basehttp 8896 1100 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:25:33,358 basehttp 8896 9420 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:25:33,364 basehttp 8896 1100 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:25:33,451 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:25:33,474 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:25:42,903 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:25:42,940 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:25:51,252 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:25:51,288 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:26:02,165 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:26:02,177 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:28:40,952 basehttp 8896 5768 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:28:40,988 basehttp 8896 12072 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:29:27,170 basehttp 8896 1100 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:29:27,222 basehttp 8896 1100 "GET /static/js/app.js HTTP/1.1" 200 34855
+INFO 2026-03-12 16:29:27,293 basehttp 8896 1100 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:29:27,329 basehttp 8896 1100 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:29:27,332 basehttp 8896 9420 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:29:27,364 basehttp 8896 9420 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:29:27,383 basehttp 8896 9420 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+ERROR 2026-03-12 16:29:39,250 log 8896 9420 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:29:39,284 basehttp 8896 9420 "GET /api/billing/users/ HTTP/1.1" 500 158506
+ERROR 2026-03-12 16:29:39,442 log 8896 1100 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:29:39,490 basehttp 8896 1100 "GET /api/billing/users/ HTTP/1.1" 500 158506
+INFO 2026-03-12 16:29:41,229 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:29:41,240 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:30:07,674 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:30:07,686 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:31:48,751 basehttp 8896 15044 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:31:48,932 basehttp 8896 15212 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:32:05,471 basehttp 8896 15044 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:32:05,509 basehttp 8896 15212 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:32:33,965 basehttp 8896 1100 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:32:34,075 basehttp 8896 1100 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:32:34,075 basehttp 8896 9420 "GET /static/js/app.js HTTP/1.1" 304 0
+INFO 2026-03-12 16:32:34,159 basehttp 8896 9420 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:32:34,191 basehttp 8896 9420 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:32:34,232 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:32:34,309 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:32:34,319 basehttp 8896 1100 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:32:47,715 basehttp 8896 1100 "GET /api/management/reports/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:32:47,731 basehttp 8896 1100 "GET /api/management/reports/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:32:51,039 basehttp 8896 1100 "GET /api/management/reports/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:32:51,054 basehttp 8896 1100 "GET /api/management/reports/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:33:01,256 basehttp 8896 1100 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:33:01,669 basehttp 8896 1100 "GET /static/css/hotspot.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:33:01,894 basehttp 8896 1100 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:33:55,511 basehttp 8896 14516 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:33:55,550 basehttp 8896 9744 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:35:01,420 basehttp 8896 14516 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:35:01,454 basehttp 8896 16104 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:35:19,434 basehttp 8896 1100 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:35:19,901 basehttp 8896 1100 "GET /static/js/hotspot.js HTTP/1.1" 304 0
+INFO 2026-03-12 16:35:20,220 basehttp 8896 1100 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:36:39,872 basehttp 8896 14516 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:36:39,921 basehttp 8896 9096 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:37:31,105 basehttp 8896 14516 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:37:31,838 basehttp 8896 9096 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:38:24,718 basehttp 8896 14516 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:38:24,752 basehttp 8896 9096 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:39:37,939 basehttp 8896 1100 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:39:38,050 basehttp 8896 1100 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:39:39,344 basehttp 8896 1100 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:39:39,422 basehttp 8896 1100 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 1089
+INFO 2026-03-12 16:39:53,296 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+INFO 2026-03-12 16:39:53,312 basehttp 8896 1100 "GET /api/billing/public/plans/ HTTP/1.1" 200 1685
+ERROR 2026-03-12 16:40:03,033 log 8896 1100 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:40:03,057 basehttp 8896 1100 "GET /api/billing/users/ HTTP/1.1" 500 158506
+ERROR 2026-03-12 16:40:03,176 log 8896 9672 Internal Server Error: /api/billing/users/
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 43, in list
+    return self.get_paginated_response(serializer.data)
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 687, in to_representation
+    self.child.to_representation(item) for item in iterable
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 507, in to_representation
+    for field in fields:
+                 ^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 368, in _readable_fields
+    for field in self.fields.values():
+                 ^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ~~~~~~~~~~~~~~~~^
+        source, info, model, depth
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\OneDrive\Pictures\Camera Roll\wifi billing system 001\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+    ...<2 lines>...
+    )
+django.core.exceptions.ImproperlyConfigured: Field name `phone` is not valid for model `User`.
+ERROR 2026-03-12 16:40:03,202 basehttp 8896 9672 "GET /api/billing/users/ HTTP/1.1" 500 158506
+INFO 2026-03-12 16:48:25,748 autoreload 10556 12228 Watching for file changes with StatReloader
+INFO 2026-03-12 16:49:10,224 basehttp 10556 13360 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:49:10,929 basehttp 10556 13360 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:49:11,415 basehttp 10556 15528 "GET /static/js/app.js HTTP/1.1" 200 34855
+INFO 2026-03-12 16:49:24,724 basehttp 10556 15528 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+WARNING 2026-03-12 16:49:24,784 log 10556 13360 Not Found: /favicon.ico
+WARNING 2026-03-12 16:49:24,795 basehttp 10556 13360 "GET /favicon.ico HTTP/1.1" 404 3171
+INFO 2026-03-12 16:49:24,821 basehttp 10556 15528 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:49:24,854 basehttp 10556 4424 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:49:24,938 basehttp 10556 4424 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:49:24,951 basehttp 10556 15528 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+WARNING 2026-03-12 16:49:32,565 log 10556 15528 Forbidden: /api/billing/users/
+WARNING 2026-03-12 16:49:32,614 basehttp 10556 15528 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 16:49:32,632 log 10556 4424 Forbidden: /api/billing/users/
+WARNING 2026-03-12 16:49:32,640 basehttp 10556 4424 "GET /api/billing/users/ HTTP/1.1" 403 58
+INFO 2026-03-12 16:49:39,042 basehttp 10556 16780 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:49:39,098 basehttp 10556 16780 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+WARNING 2026-03-12 16:49:48,295 log 10556 16780 Forbidden: /api/billing/users/
+WARNING 2026-03-12 16:49:48,312 basehttp 10556 16780 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 16:49:48,320 log 10556 16816 Forbidden: /api/billing/users/
+WARNING 2026-03-12 16:49:48,323 basehttp 10556 16816 "GET /api/billing/users/ HTTP/1.1" 403 58
+INFO 2026-03-12 16:50:36,158 basehttp 10556 928 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:50:36,320 basehttp 10556 17132 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:51:46,097 basehttp 10556 928 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:51:46,155 basehttp 10556 3972 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:52:31,541 basehttp 10556 17032 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:52:31,919 basehttp 10556 17032 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:52:32,355 basehttp 10556 17032 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:52:32,356 basehttp 10556 14024 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:52:32,454 basehttp 10556 17132 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:52:32,546 basehttp 10556 17056 "GET /static/admin/css/login.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:52:32,798 basehttp 10556 16988 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:52:32,906 basehttp 10556 4748 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-03-12 16:52:32,935 basehttp 10556 16988 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+WARNING 2026-03-12 16:52:33,256 log 10556 16988 Not Found: /favicon.ico
+WARNING 2026-03-12 16:52:33,314 basehttp 10556 16988 "GET /favicon.ico HTTP/1.1" 404 3171
+INFO 2026-03-12 16:53:40,803 basehttp 10556 10612 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:53:41,221 basehttp 10556 8612 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:54:07,760 basehttp 10556 10612 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:54:07,828 basehttp 10556 8612 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:54:30,981 basehttp 10556 10612 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:54:32,435 basehttp 10556 8612 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 16:55:00,807 basehttp 10556 10612 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:55:00,869 basehttp 10556 8612 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 16:55:27,509 basehttp 10556 10612 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:55:27,521 basehttp 10556 10612 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:55:27,666 basehttp 10556 8612 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 16:55:27,676 basehttp 10556 8612 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 16:55:54,332 basehttp 10556 16988 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 16:55:54,852 basehttp 10556 16988 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2026-03-12 16:55:54,853 basehttp 10556 4748 "GET /static/js/app.js HTTP/1.1" 304 0
+INFO 2026-03-12 16:55:55,068 basehttp 10556 4748 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:55:55,119 basehttp 10556 4748 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 16:55:55,150 basehttp 10556 16988 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:55:55,217 basehttp 10556 16988 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 16:55:55,237 basehttp 10556 4748 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+WARNING 2026-03-12 16:56:14,553 log 10556 4748 Forbidden: /api/networking/routers/
+WARNING 2026-03-12 16:56:14,563 basehttp 10556 4748 "GET /api/networking/routers/ HTTP/1.1" 403 58
+WARNING 2026-03-12 16:56:14,567 log 10556 4748 Forbidden: /api/networking/routers/
+WARNING 2026-03-12 16:56:14,571 basehttp 10556 4748 "GET /api/networking/routers/ HTTP/1.1" 403 58
+WARNING 2026-03-12 16:56:30,521 log 10556 4748 Forbidden: /api/management/reports/
+WARNING 2026-03-12 16:56:30,527 basehttp 10556 4748 "GET /api/management/reports/ HTTP/1.1" 403 58
+WARNING 2026-03-12 16:56:30,533 log 10556 4748 Forbidden: /api/management/reports/
+WARNING 2026-03-12 16:56:30,541 basehttp 10556 4748 "GET /api/management/reports/ HTTP/1.1" 403 58
+INFO 2026-03-12 17:17:20,066 basehttp 10556 9408 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 17:17:20,119 basehttp 10556 9408 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2026-03-12 17:17:20,121 basehttp 10556 16004 "GET /static/js/app.js HTTP/1.1" 200 61212
+INFO 2026-03-12 17:17:20,242 basehttp 10556 16004 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 17:17:20,312 basehttp 10556 9408 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 17:17:20,447 basehttp 10556 16004 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:17:20,520 basehttp 10556 16004 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:17:20,566 basehttp 10556 9408 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+WARNING 2026-03-12 17:17:25,897 log 10556 9408 Forbidden: /api/billing/users/
+WARNING 2026-03-12 17:17:25,934 basehttp 10556 9408 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:25,990 log 10556 16004 Forbidden: /api/billing/users/
+WARNING 2026-03-12 17:17:25,997 basehttp 10556 16004 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:30,203 log 10556 16004 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 17:17:30,204 basehttp 10556 16004 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:30,208 log 10556 9408 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 17:17:30,218 basehttp 10556 9408 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:40,712 log 10556 9408 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 17:17:40,715 basehttp 10556 9408 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:40,723 log 10556 16004 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 17:17:40,731 basehttp 10556 16004 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:43,534 log 10556 16004 Forbidden: /api/billing/loyalty-points/
+WARNING 2026-03-12 17:17:43,537 basehttp 10556 16004 "GET /api/billing/loyalty-points/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:17:43,554 log 10556 9408 Forbidden: /api/billing/loyalty-points/
+WARNING 2026-03-12 17:17:43,555 basehttp 10556 9408 "GET /api/billing/loyalty-points/ HTTP/1.1" 403 58
+INFO 2026-03-12 17:18:01,059 basehttp 10556 9408 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:18:01,067 basehttp 10556 16004 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:21:44,630 basehttp 10556 5320 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 17:21:44,748 basehttp 10556 5320 "GET /static/js/app.js HTTP/1.1" 200 86552
+INFO 2026-03-12 17:21:44,945 basehttp 10556 5320 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 17:21:44,980 basehttp 10556 16964 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 17:21:44,988 basehttp 10556 5320 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:21:45,069 basehttp 10556 5320 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:21:45,090 basehttp 10556 16964 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+WARNING 2026-03-12 17:21:53,466 log 10556 16964 Forbidden: /api/management/reports/
+WARNING 2026-03-12 17:21:53,468 basehttp 10556 16964 "GET /api/management/reports/ HTTP/1.1" 403 58
+WARNING 2026-03-12 17:21:53,472 log 10556 5320 Forbidden: /api/management/reports/
+WARNING 2026-03-12 17:21:53,478 basehttp 10556 5320 "GET /api/management/reports/ HTTP/1.1" 403 58
+INFO 2026-03-12 17:26:07,825 basehttp 10556 9128 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 17:29:00,188 basehttp 10556 17144 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-03-12 17:29:00,241 basehttp 10556 17144 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4199
+INFO 2026-03-12 17:29:00,479 basehttp 10556 17144 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:00,479 basehttp 10556 2348 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:00,503 basehttp 10556 2488 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:00,551 basehttp 10556 2348 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:00,556 basehttp 10556 10232 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:00,556 basehttp 10556 2488 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:00,556 basehttp 10556 6564 "GET /static/admin/css/login.css HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:07,211 basehttp 10556 2488 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 17:29:07,662 basehttp 10556 2488 "GET /static/js/app.js HTTP/1.1" 304 0
+INFO 2026-03-12 17:29:07,762 basehttp 10556 2488 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 17:29:07,837 basehttp 10556 10232 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 17:29:07,911 basehttp 10556 2488 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:29:08,011 basehttp 10556 2488 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:29:08,019 basehttp 10556 10232 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 17:29:18,205 basehttp 10556 10232 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 17:29:18,594 basehttp 10556 10232 "GET /static/css/hotspot.css HTTP/1.1" 200 9031
+INFO 2026-03-12 17:29:18,594 basehttp 10556 2488 "GET /static/js/hotspot.js HTTP/1.1" 200 16610
+INFO 2026-03-12 17:29:18,861 basehttp 10556 2488 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:31:46,517 basehttp 10556 2488 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 17:31:46,954 basehttp 10556 2488 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:33:33,759 basehttp 10556 15640 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:33:33,808 basehttp 10556 15288 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:33:53,381 basehttp 10556 2488 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 17:33:53,633 basehttp 10556 2488 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:33:55,236 basehttp 10556 2488 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 17:33:55,365 basehttp 10556 2488 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:44:16,116 basehttp 10556 9968 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 17:44:16,225 basehttp 10556 9968 "GET /static/js/hotspot.js HTTP/1.1" 304 0
+INFO 2026-03-12 17:44:16,344 basehttp 10556 9968 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 17:44:17,256 basehttp 10556 9968 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 17:44:17,391 basehttp 10556 9968 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+INFO 2026-03-12 18:32:14,616 autoreload 2732 1844 Watching for file changes with StatReloader
+INFO 2026-03-12 22:03:35,183 autoreload 7444 7944 Watching for file changes with StatReloader
+INFO 2026-03-12 22:05:31,789 autoreload 11432 13540 Watching for file changes with StatReloader
+INFO 2026-03-12 22:09:05,747 autoreload 15248 13396 Watching for file changes with StatReloader
+INFO 2026-03-12 22:11:20,876 basehttp 15248 13540 "GET /hotspot/ HTTP/1.1" 200 7435
+INFO 2026-03-12 22:11:20,959 basehttp 15248 13540 "GET /static/css/hotspot.css HTTP/1.1" 304 0
+INFO 2026-03-12 22:11:20,960 basehttp 15248 14852 "GET /static/js/hotspot.js HTTP/1.1" 304 0
+INFO 2026-03-12 22:11:21,346 basehttp 15248 14852 "GET /api/payments/hotspot/plans/ HTTP/1.1" 200 52
+WARNING 2026-03-12 22:11:21,364 log 15248 13540 Not Found: /favicon.ico
+WARNING 2026-03-12 22:11:21,381 basehttp 15248 13540 "GET /favicon.ico HTTP/1.1" 404 3171
+INFO 2026-03-12 22:11:30,403 basehttp 15248 13540 "GET / HTTP/1.1" 200 12369
+INFO 2026-03-12 22:11:30,611 basehttp 15248 13540 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2026-03-12 22:11:30,805 basehttp 15248 13540 "GET /static/js/app.js HTTP/1.1" 304 0
+INFO 2026-03-12 22:11:31,045 basehttp 15248 13540 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 22:11:31,151 basehttp 15248 14852 "GET /api/billing/public/dashboard-stats/ HTTP/1.1" 200 291
+INFO 2026-03-12 22:11:31,186 basehttp 15248 13540 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 22:11:31,328 basehttp 15248 13540 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 22:11:31,413 basehttp 15248 14852 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+WARNING 2026-03-12 22:11:37,812 log 15248 14852 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:11:37,814 basehttp 15248 14852 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:11:37,818 log 15248 13540 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:11:37,828 basehttp 15248 13540 "GET /api/billing/users/ HTTP/1.1" 403 58
+INFO 2026-03-12 22:12:22,970 basehttp 15248 13540 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+INFO 2026-03-12 22:12:22,982 basehttp 15248 14852 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+WARNING 2026-03-12 22:12:27,719 log 15248 14852 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 22:12:27,726 basehttp 15248 14852 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:12:27,733 log 15248 13540 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 22:12:27,735 basehttp 15248 13540 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:11,829 log 15248 16324 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:24:11,831 basehttp 15248 16324 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:11,848 log 15248 9192 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:24:11,850 basehttp 15248 9192 "GET /api/billing/users/ HTTP/1.1" 403 58
+INFO 2026-03-12 22:24:13,929 basehttp 15248 9192 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+INFO 2026-03-12 22:24:13,936 basehttp 15248 16324 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+WARNING 2026-03-12 22:24:15,601 log 15248 16324 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 22:24:15,603 basehttp 15248 16324 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:15,608 log 15248 9192 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 22:24:15,609 basehttp 15248 9192 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:17,298 log 15248 9192 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 22:24:17,299 basehttp 15248 9192 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:17,316 log 15248 16324 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 22:24:17,321 basehttp 15248 16324 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:19,825 log 15248 16324 Forbidden: /api/billing/loyalty-points/
+WARNING 2026-03-12 22:24:19,826 basehttp 15248 16324 "GET /api/billing/loyalty-points/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:19,829 log 15248 9192 Forbidden: /api/billing/loyalty-points/
+WARNING 2026-03-12 22:24:19,830 basehttp 15248 9192 "GET /api/billing/loyalty-points/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:22,543 log 15248 9192 Forbidden: /api/billing/leads/
+WARNING 2026-03-12 22:24:22,544 basehttp 15248 9192 "GET /api/billing/leads/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:22,548 log 15248 16324 Forbidden: /api/billing/leads/
+WARNING 2026-03-12 22:24:22,549 basehttp 15248 16324 "GET /api/billing/leads/ HTTP/1.1" 403 58
+INFO 2026-03-12 22:24:29,794 basehttp 15248 16324 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+INFO 2026-03-12 22:24:29,802 basehttp 15248 9192 "GET /api/billing/public/recent-transactions/ HTTP/1.1" 200 29
+WARNING 2026-03-12 22:24:41,437 log 15248 9192 Forbidden: /api/management/reports/
+WARNING 2026-03-12 22:24:41,438 basehttp 15248 9192 "GET /api/management/reports/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:24:41,441 log 15248 16324 Forbidden: /api/management/reports/
+WARNING 2026-03-12 22:24:41,442 basehttp 15248 16324 "GET /api/management/reports/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:29,886 log 15248 16324 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:28:29,889 basehttp 15248 16324 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:29,895 log 15248 9192 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:28:29,899 basehttp 15248 9192 "GET /api/billing/users/ HTTP/1.1" 403 58
+INFO 2026-03-12 22:28:35,549 basehttp 15248 9192 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+INFO 2026-03-12 22:28:35,559 basehttp 15248 16324 "GET /api/billing/public/plans/ HTTP/1.1" 200 29
+WARNING 2026-03-12 22:28:38,167 log 15248 16324 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 22:28:38,169 basehttp 15248 16324 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:38,175 log 15248 9192 Forbidden: /api/billing/advertisements/
+WARNING 2026-03-12 22:28:38,175 basehttp 15248 9192 "GET /api/billing/advertisements/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:43,208 log 15248 9192 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 22:28:43,209 basehttp 15248 9192 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:43,212 log 15248 16324 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 22:28:43,214 basehttp 15248 16324 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:46,308 log 15248 16324 Forbidden: /api/billing/loyalty-points/
+WARNING 2026-03-12 22:28:46,309 basehttp 15248 16324 "GET /api/billing/loyalty-points/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:28:46,313 log 15248 9192 Forbidden: /api/billing/loyalty-points/
+WARNING 2026-03-12 22:28:46,314 basehttp 15248 9192 "GET /api/billing/loyalty-points/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:29:31,645 log 15248 9192 Forbidden: /api/billing/leads/
+WARNING 2026-03-12 22:29:31,646 basehttp 15248 9192 "GET /api/billing/leads/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:29:31,650 log 15248 16324 Forbidden: /api/billing/leads/
+WARNING 2026-03-12 22:29:31,651 basehttp 15248 16324 "GET /api/billing/leads/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:29:40,097 log 15248 16324 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:29:40,098 basehttp 15248 16324 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:29:40,103 log 15248 9192 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:29:40,104 basehttp 15248 9192 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:32:19,598 log 15248 9192 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:32:19,600 basehttp 15248 9192 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:32:19,608 log 15248 16324 Forbidden: /api/billing/users/
+WARNING 2026-03-12 22:32:19,609 basehttp 15248 16324 "GET /api/billing/users/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:33:03,809 log 15248 16324 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 22:33:03,810 basehttp 15248 16324 "GET /api/billing/sms/ HTTP/1.1" 403 58
+WARNING 2026-03-12 22:33:03,814 log 15248 9192 Forbidden: /api/billing/sms/
+WARNING 2026-03-12 22:33:03,814 basehttp 15248 9192 "GET /api/billing/sms/ HTTP/1.1" 403 58

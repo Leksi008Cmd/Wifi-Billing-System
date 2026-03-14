@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Hotspot</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div id="plansContainer"></div>
+    
+    <script>
+        // Test the API directly
+        fetch('/api/payments/hotspot/plans/')
+            .then(response => response.json())
+            .then(data => {
+                console.log('API Response:', data);
+                const container = document.getElementById('plansContainer');
+                
+                if (data.results && data.results.length > 0) {
+                    container.innerHTML = '<h3>Plans loaded successfully!</h3>';
+                    data.results.forEach(plan => {
+                        container.innerHTML += `<p>${plan.name} - KSh ${plan.price} - ${plan.duration_display}</p>`;
+                    });
+                } else {
+                    container.innerHTML = '<p>No plans found</p>';
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.getElementById('plansContainer').innerHTML = '<p>Error loading plans</p>';
+            });
+    </script>
+</body>
+</html>

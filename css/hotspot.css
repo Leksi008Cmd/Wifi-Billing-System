@@ -1,0 +1,521 @@
+/* WiFi Hotspot Login Portal Styles */
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --dark-color: #343a40;
+    --light-color: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.hotspot-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.hotspot-header {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hotspot-header .logo h2 {
+    color: #fff;
+    font-weight: 600;
+    margin: 0;
+}
+
+.hotspot-header .header-info {
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.hotspot-header .status-indicator {
+    margin-right: 20px;
+}
+
+.hotspot-header .connection-speed {
+    opacity: 0.8;
+}
+
+/* Main Content */
+.hotspot-main {
+    flex: 1;
+    padding: 40px 0;
+}
+
+.hotspot-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Welcome Section */
+.welcome-section h1 {
+    color: var(--dark-color);
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+}
+
+.welcome-section .lead {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+
+/* Plans Section */
+.plans-section h3 {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.plan-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+    height: 100%;
+}
+
+.plan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    border-color: var(--primary-color);
+}
+
+.plan-card.selected {
+    border-color: var(--primary-color);
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.05) 0%, rgba(0, 123, 255, 0.1) 100%);
+}
+
+.plan-card.featured {
+    border-color: var(--warning-color);
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.05) 0%, rgba(255, 193, 7, 0.1) 100%);
+}
+
+.plan-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.plan-header h4 {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.plan-header .price {
+    color: var(--primary-color);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.plan-header .badge {
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    padding: 5px 15px;
+    font-size: 0.75rem;
+}
+
+.plan-body {
+    margin-bottom: 20px;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.plan-features li {
+    padding: 8px 0;
+    color: var(--secondary-color);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+}
+
+.plan-features li i {
+    color: var(--success-color);
+    margin-right: 10px;
+    width: 16px;
+}
+
+.plan-footer {
+    margin-top: auto;
+}
+
+.btn-select-plan {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 12px 20px;
+    transition: all 0.3s;
+}
+
+.btn-select-plan:hover {
+    transform: translateY(-2px);
+}
+
+/* Payment Section */
+.payment-section {
+    margin-top: 40px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.payment-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.payment-card h4 {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.selected-plan-info {
+    background: var(--light-color);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.selected-plan-info p {
+    margin: 5px 0;
+    color: var(--secondary-color);
+}
+
+.selected-plan-info strong {
+    color: var(--dark-color);
+}
+
+/* Processing Section */
+.processing-section {
+    margin-top: 40px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.processing-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.processing-card .spinner-border {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 20px;
+}
+
+.processing-card h4 {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.processing-card p {
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.countdown {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Success Section */
+.success-section {
+    margin-top: 40px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.success-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.success-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.success-card h4 {
+    color: var(--success-color);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.success-card p {
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.connection-info {
+    background: var(--light-color);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.connection-info p {
+    margin: 8px 0;
+    color: var(--secondary-color);
+}
+
+.connection-info strong {
+    color: var(--dark-color);
+}
+
+/* Footer */
+.hotspot-footer {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    margin-top: auto;
+}
+
+.hotspot-footer p {
+    margin: 0;
+    opacity: 0.8;
+}
+
+.support-info {
+    opacity: 0.8;
+}
+
+/* Form Styles */
+.form-control {
+    border-radius: 10px;
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.form-label {
+    color: var(--dark-color);
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+/* Button Styles */
+.btn {
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-weight: 600;
+    transition: all 0.3s;
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.btn-success {
+    background: var(--success-color);
+}
+
+.btn-success:hover {
+    background: #1e7e34;
+}
+
+.btn-warning {
+    background: var(--warning-color);
+    color: var(--dark-color);
+}
+
+.btn-warning:hover {
+    background: #e0a800;
+    color: var(--dark-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hotspot-card {
+        padding: 25px 20px;
+        margin: 0 15px;
+    }
+    
+    .welcome-section h1 {
+        font-size: 2rem;
+    }
+    
+    .welcome-section .lead {
+        font-size: 1rem;
+    }
+    
+    .plan-card {
+        padding: 20px 15px;
+    }
+    
+    .plan-header .price {
+        font-size: 1.5rem;
+    }
+    
+    .payment-card,
+    .processing-card,
+    .success-card {
+        padding: 25px 20px;
+        margin: 0 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hotspot-main {
+        padding: 20px 0;
+    }
+    
+    .hotspot-card {
+        padding: 20px 15px;
+        margin: 0 10px;
+    }
+    
+    .welcome-section h1 {
+        font-size: 1.75rem;
+    }
+    
+    .plan-card {
+        padding: 15px;
+    }
+    
+    .plan-header h4 {
+        font-size: 1.1rem;
+    }
+    
+    .plan-header .price {
+        font-size: 1.3rem;
+    }
+    
+    .plan-features li {
+        font-size: 0.85rem;
+    }
+    
+    .payment-card,
+    .processing-card,
+    .success-card {
+        padding: 20px 15px;
+        margin: 0 10px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+/* Loading State */
+.loading {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* Error States */
+.error-message {
+    background: rgba(220, 53, 69, 0.1);
+    color: var(--danger-color);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.success-message {
+    background: rgba(40, 167, 69, 0.1);
+    color: var(--success-color);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(40, 167, 69, 0.3);
+}

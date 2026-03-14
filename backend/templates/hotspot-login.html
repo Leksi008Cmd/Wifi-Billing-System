@@ -1,0 +1,141 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kresten WiFi - Login Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="{% static 'css/hotspot.css' %}" rel="stylesheet">
+</head>
+<body>
+    <div class="hotspot-container">
+        <!-- Header -->
+        <header class="hotspot-header">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <div class="logo">
+                            <h2><i class="fas fa-wifi"></i> Kresten WiFi</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="header-info text-end">
+                            <span class="status-indicator">
+                                <i class="fas fa-circle text-success"></i> Online
+                            </span>
+                            <span class="connection-speed">
+                                <i class="fas fa-tachometer-alt"></i> High Speed
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Main Content -->
+        <main class="hotspot-main">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="hotspot-card">
+                            <!-- Welcome Section -->
+                            <div class="welcome-section text-center mb-4">
+                                <h1>Welcome to Kresten  WiFi</h1>
+                                <p class="lead">Choose a plan and get connected instantly!</p>
+                            </div>
+                            
+                            <!-- Plans Section -->
+                            <div class="plans-section">
+                                <h3 class="text-center mb-4">Choose Your Plan</h3>
+                                <div class="row g-3" id="plansContainer">
+                                    <!-- Plans will be loaded dynamically from API -->
+                                </div>
+                            </div>
+                            
+                            <!-- Payment Section -->
+                            <div class="payment-section" id="paymentSection" style="display: none;">
+                                <div class="payment-card">
+                                    <h4>Complete Your Payment</h4>
+                                    <div class="selected-plan-info">
+                                        <p><strong>Selected Plan:</strong> <span id="selectedPlanName"></span></p>
+                                        <p><strong>Amount:</strong> <span id="selectedPlanPrice"></span></p>
+                                    </div>
+                                    
+                                    <form id="paymentForm">
+                                        <div class="mb-3">
+                                            <label for="phoneNumber" class="form-label">Phone Number (M-Pesa)</label>
+                                            <input type="tel" class="form-control" id="phoneNumber" placeholder="07XX XXX XXX" required>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">Email (Optional)</label>
+                                            <input type="email" class="form-control" id="email" placeholder="your@email.com">
+                                        </div>
+                                        
+                                        <button type="submit" class="btn btn-success btn-lg w-100" id="payButton">
+                                            <i class="fas fa-mobile-alt"></i> Pay with M-Pesa
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                            
+                            <!-- Processing Section -->
+                            <div class="processing-section" id="processingSection" style="display: none;">
+                                <div class="processing-card">
+                                    <div class="spinner-border text-primary" role="status">
+                                        <span class="visually-hidden">Processing...</span>
+                                    </div>
+                                    <h4>Processing Payment...</h4>
+                                    <p>Please check your phone for M-Pesa STK Push</p>
+                                    <div class="countdown">
+                                        <span id="countdown">30</span> seconds remaining
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Success Section -->
+                            <div class="success-section" id="successSection" style="display: none;">
+                                <div class="success-card">
+                                    <div class="success-icon">
+                                        <i class="fas fa-check-circle text-success"></i>
+                                    </div>
+                                    <h4>Payment Successful!</h4>
+                                    <p>Your WiFi connection is now active. You can now browse the internet.</p>
+                                    <div class="connection-info">
+                                        <p><strong>Plan:</strong> <span id="activePlan"></span></p>
+                                        <p><strong>Valid until:</strong> <span id="expiryTime"></span></p>
+                                    </div>
+                                    <button class="btn btn-primary btn-lg" id="connectButton">
+                                        <i class="fas fa-wifi"></i> Connect to Internet
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="hotspot-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p>&copy; 2026 Kresten WiFi. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <span class="support-info">
+                            <i class="fas fa-phone"></i> Support: 0745176328
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'js/hotspot.js' %}"></script>
+</body>
+</html>
